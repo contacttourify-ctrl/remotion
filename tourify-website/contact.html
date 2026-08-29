@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اتصل بنا | توريفي للسياحة والأسفار</title>
+  <meta name="description" content="تواصل مع توريفي للسياحة والأسفار — احجز رحلتك أو اطلب عرض سعر." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="Tourify Travel" class="brand__logo" />
+        <span class="brand__text"><span class="brand__ar" data-ar="توريفي" data-en="Tourify">توريفي</span><span class="brand__en">TOURIFY TRAVEL</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="services.html" data-ar="الخدمات" data-en="Services">الخدمات</a>
+        <a href="destinations.html" data-ar="الوجهات" data-en="Destinations">الوجهات</a>
+        <a href="about.html" data-ar="من نحن" data-en="About">من نحن</a>
+        <a href="contact.html" class="active" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" data-lang-toggle>English</button>
+        <a href="#form" class="btn btn-primary" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</h1>
+      <p class="breadcrumb"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a> <span>›</span> <span data-ar="اتصل بنا" data-en="Contact">اتصل بنا</span></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="reveal">
+          <span class="kicker" style="color:var(--red);font-weight:800;" data-ar="نحن هنا لمساعدتك" data-en="We're here to help">نحن هنا لمساعدتك</span>
+          <h2 style="color:var(--navy);font-size:30px;margin-bottom:24px;" data-ar="تواصل مع فريقنا" data-en="Get in touch with our team">تواصل مع فريقنا</h2>
+
+          <div class="info-card">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h4 data-ar="العنوان" data-en="Address">العنوان</h4><p data-ar="الجزائر العاصمة، الجزائر" data-en="Algiers, Algeria">الجزائر العاصمة، الجزائر</p></div>
+          </div>
+          <div class="info-card">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.4-1.2a2 2 0 012.1-.5c.9.3 1.8.5 2.7.6a2 2 0 011.7 2z"/></svg></div>
+            <div><h4 data-ar="الهاتف" data-en="Phone">الهاتف</h4><p><a href="tel:+213000000000" dir="ltr">+213 00 00 00 00</a></p></div>
+          </div>
+          <div class="info-card">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></div>
+            <div><h4 data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</h4><p><a href="mailto:contact.tourify@gmail.com">contact.tourify@gmail.com</a></p></div>
+          </div>
+          <div class="info-card">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.1.3.7 1.1 1.4 1.7.9.8 1.7 1.1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.3z"/></svg></div>
+            <div><h4 data-ar="واتساب" data-en="WhatsApp">واتساب</h4><p><a href="https://wa.me/213000000000" target="_blank" rel="noopener" dir="ltr">+213 00 00 00 00</a></p></div>
+          </div>
+
+          <div class="info-card">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div><h4 data-ar="أوقات العمل" data-en="Working Hours">أوقات العمل</h4><p data-ar="السبت – الخميس: 9:00 – 18:00" data-en="Sat – Thu: 9:00 – 18:00">السبت – الخميس: 9:00 – 18:00</p></div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="reveal" id="form">
+          <form class="form" data-demo-form>
+            <div class="row">
+              <div class="field">
+                <label data-ar="الاسم الكامل" data-en="Full name">الاسم الكامل</label>
+                <input type="text" required data-ar-ph="اكتب اسمك" data-en-ph="Your name" placeholder="اكتب اسمك" />
+              </div>
+              <div class="field">
+                <label data-ar="رقم الهاتف" data-en="Phone">رقم الهاتف</label>
+                <input type="tel" required data-ar-ph="+213 ..." data-en-ph="+213 ..." placeholder="+213 ..." dir="ltr" />
+              </div>
+            </div>
+            <div class="field">
+              <label data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+              <input type="email" data-ar-ph="example@email.com" data-en-ph="example@email.com" placeholder="example@email.com" dir="ltr" />
+            </div>
+            <div class="row">
+              <div class="field">
+                <label data-ar="نوع الخدمة" data-en="Service">نوع الخدمة</label>
+                <select>
+                  <option data-ar="رحلة منظمة" data-en="Organized trip">رحلة منظمة</option>
+                  <option data-ar="تذكرة طيران" data-en="Flight ticket">تذكرة طيران</option>
+                  <option data-ar="حج / عمرة" data-en="Hajj / Umrah">حج / عمرة</option>
+                  <option data-ar="فيزا" data-en="Visa">فيزا</option>
+                  <option data-ar="حجز فندق" data-en="Hotel booking">حجز فندق</option>
+                </select>
+              </div>
+              <div class="field">
+                <label data-ar="الوجهة" data-en="Destination">الوجهة</label>
+                <input type="text" data-ar-ph="إلى أين؟" data-en-ph="Where to?" placeholder="إلى أين؟" />
+              </div>
+            </div>
+            <div class="field">
+              <label data-ar="رسالتك" data-en="Your message">رسالتك</label>
+              <textarea data-ar-ph="أخبرنا بتفاصيل رحلتك..." data-en-ph="Tell us about your trip..." placeholder="أخبرنا بتفاصيل رحلتك..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;" data-ar="إرسال الطلب" data-en="Send request">إرسال الطلب</button>
+            <p class="form-note" data-ar="سنتواصل معك خلال 24 ساعة. * هذا نموذج تجريبي للعرض." data-en="We'll get back to you within 24 hours. * This is a demo form.">سنتواصل معك خلال 24 ساعة. * هذا نموذج تجريبي للعرض.</p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="map-embed reveal" style="margin-top:50px;">
+        <iframe title="Tourify Travel location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Algiers,Algeria&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand"><img src="assets/logo.svg" alt="Tourify Travel" class="brand__logo" /><span class="brand__text"><span class="brand__ar">توريفي</span><span class="brand__en">TOURIFY TRAVEL</span></span></div>
+        <p data-ar="وكالة سياحة وأسفار متكاملة. نحوّل أحلامك في السفر إلى ذكريات لا تُنسى." data-en="A full-service travel agency. We turn your travel dreams into unforgettable memories.">وكالة سياحة وأسفار متكاملة. نحوّل أحلامك في السفر إلى ذكريات لا تُنسى.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.5 9.9v-7H8v-2.9h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6v1.9h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1012 18.6 6.6 6.6 0 0012 5.4zm0 10.9a4.3 4.3 0 110-8.6 4.3 4.3 0 010 8.6zM18.9 5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg></a>
+          <a href="https://wa.me/213000000000" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.1.3.7 1.1 1.4 1.7.9.8 1.7 1.1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+          <li><a href="services.html" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+          <li><a href="destinations.html" data-ar="الوجهات" data-en="Destinations">الوجهات</a></li>
+          <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+          <li><a href="contact.html" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+        <ul class="footer-links">
+          <li><a href="services.html" data-ar="رحلات منظمة" data-en="Organized trips">رحلات منظمة</a></li>
+          <li><a href="services.html" data-ar="تذاكر طيران" data-en="Flight tickets">تذاكر طيران</a></li>
+          <li><a href="services.html" data-ar="حج وعمرة" data-en="Hajj & Umrah">حج وعمرة</a></li>
+          <li><a href="services.html" data-ar="فيزا" data-en="Visa">فيزا</a></li>
+          <li><a href="services.html" data-ar="حجز فنادق" data-en="Hotel booking">حجز فنادق</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+        <ul class="footer-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-ar="الجزائر العاصمة، الجزائر" data-en="Algiers, Algeria">الجزائر العاصمة، الجزائر</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.4-1.2a2 2 0 012.1-.5c.9.3 1.8.5 2.7.6a2 2 0 011.7 2z"/></svg><a href="tel:+213000000000" dir="ltr">+213 00 00 00 00</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg><a href="mailto:contact.tourify@gmail.com">contact.tourify@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span data-ar="© " data-en="© ">© </span><span data-year>2026</span>
+      <span data-ar=" توريفي للسياحة والأسفار. جميع الحقوق محفوظة." data-en=" Tourify Travel. All rights reserved."> توريفي للسياحة والأسفار. جميع الحقوق محفوظة.</span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/213000000000" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.1.3.7 1.1 1.4 1.7.9.8 1.7 1.1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+  <script>
+    document.getElementById("navToggle").addEventListener("click", function () {
+      document.getElementById("navLinks").classList.toggle("open");
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
