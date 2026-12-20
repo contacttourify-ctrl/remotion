@@ -1,13 +1,13 @@
 // TOURIFY brand settings.
-// TODO: replace the two HEX codes with the exact colors sampled from the ORIGINAL logo file
-// (place the logo at public/brand/logo.png and set LOGO_FILE below). Never redraw the logo.
+// Colors sampled from the ORIGINAL logo (Logo Tourify FINAL BLEU). Never redraw or recolor the logo:
+// on dark footage it is always shown on a white plate.
 export const BRAND = {
-	blue: '#1D4E9E',
-	red: '#D62631',
+	blue: '#154995',
+	red: '#ED2024',
 	ink: '#0B1630',
 	gold: '#E9C77B',
 	white: '#FFFFFF',
 	// e.g. 'brand/logo.png' once the original logo is provided; null = show the agency name as plain text.
-	LOGO_FILE: null as string | null,
+	LOGO_FILE: 'brand/logo_trimmed.png' as string | null, // original logo, transparent margins trimmed only
 	NAME: 'TOURIFY TRAVEL',
 };

@@ -6,6 +6,7 @@ import {Grade} from './components/Grade';
 import {KineticText} from './components/KineticText';
 import {EndCard} from './components/EndCard';
 import {AudioMix} from './components/AudioMix';
+import {LogoReveal} from './components/LogoReveal';
 
 
 export type ReelProps = {showSlotLabels: boolean};
@@ -37,6 +38,18 @@ export const UmrahReel01: React.FC<ReelProps> = ({showSlotLabels}) => {
 					</Sequence>
 				);
 			})}
+			{(() => {
+				const c = CAPTIONS.find((x) => x.text.includes('TOURIFY'));
+				const nxt = CAPTIONS.find((x) => x.text.includes('برامج العمرة'));
+				if (!c || !nxt) return null;
+				const from = toFrame(c.start);
+				const d = toFrame(nxt.end) - from;
+				return (
+					<Sequence from={from} durationInFrames={d} name="Logo reveal">
+						<LogoReveal durationInFrames={d} />
+					</Sequence>
+				);
+			})()}
 			<Sequence from={endCardFrom} name="End card">
 				<EndCard />
 			</Sequence>

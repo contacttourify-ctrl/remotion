@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {BRAND} from '../brand';
 import {FONT_STACK} from './KineticText';
+import {LogoPlate} from './LogoPlate';
 
 // Closing card. Uses ONLY phrases from the approved script. The logo is the original file when provided.
 export const EndCard: React.FC = () => {
@@ -19,7 +20,8 @@ export const EndCard: React.FC = () => {
 			<AbsoluteFill style={{background: `radial-gradient(90% 60% at 50% 45%, rgba(11,22,48,${bg * 0.7}), rgba(5,10,24,${bg}))`}} />
 			<div style={{opacity: logo, transform: `scale(${interpolate(logo, [0, 1], [0.85, 1])})`, marginTop: -160, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
 				{BRAND.LOGO_FILE ? (
-					<Img src={staticFile(BRAND.LOGO_FILE)} style={{width: 560, height: 'auto', objectFit: 'contain'}} />
+					
+					<LogoPlate width={820} />
 				) : (
 					<div style={{color: BRAND.white, fontSize: 112, fontWeight: 900, letterSpacing: 8, textShadow: '0 6px 30px rgba(0,0,0,0.6)'}}>{BRAND.NAME}</div>
 				)}
