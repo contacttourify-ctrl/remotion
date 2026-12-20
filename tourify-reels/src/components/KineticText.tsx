@@ -15,7 +15,7 @@ export const KineticText: React.FC<{text: string; durationInFrames: number; high
 	const bar = spring({frame: frame - words.length * stagger, fps, config: {damping: 200}, durationInFrames: 14});
 
 	return (
-		<div style={{position: 'absolute', left: 60, right: 60, top: 1080, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: exit, transform: `translateY(${exitY}px)`}}>
+		<div style={{position: 'absolute', left: 60, right: 60, top: 1290, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: exit, transform: `translateY(${exitY}px)`}}>
 			<div style={{direction: 'rtl', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 22px', fontFamily: FONT_STACK}}>
 				{words.map((w, i) => {
 					const s = spring({frame: frame - i * stagger, fps, config: {damping: 16, mass: 0.6, stiffness: 140}});

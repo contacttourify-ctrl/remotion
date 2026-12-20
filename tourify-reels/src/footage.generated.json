@@ -1,1 +1,18 @@
-{}
+{
+  "s01_kaaba_hook": {
+    "src": "footage/s01_kaaba_hook.mp4",
+    "type": "video"
+  },
+  "s02_tawaf": {
+    "src": "footage/s02_tawaf.mp4",
+    "type": "video"
+  },
+  "s10_journey": {
+    "src": "footage/s10_journey.mp4",
+    "type": "video"
+  },
+  "s12_cta_kaaba": {
+    "src": "footage/s12_cta_kaaba.mp4",
+    "type": "video"
+  }
+}
