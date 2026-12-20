@@ -1,0 +1,21 @@
+{
+  "name": "tourify-reels",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render:reel01": "remotion render UmrahReel01 out/TOURIFY_UMRAH_REEL_01.mp4 --codec=h264 --audio-codec=aac --audio-bitrate=320k --crf=16",
+    "still:reel01": "remotion still UmrahReel01 out/TOURIFY_UMRAH_REEL_01_THUMBNAIL.jpg --frame=45 --image-format=jpeg"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.505",
+    "@remotion/google-fonts": "4.0.505",
+    "@remotion/media-utils": "4.0.505",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.505"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
