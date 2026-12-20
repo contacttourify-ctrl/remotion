@@ -7,8 +7,40 @@
     "src": "footage/s02_tawaf.mp4",
     "type": "video"
   },
+  "s03_haram_wide": {
+    "src": "footage/s03_haram_wide.mp4",
+    "type": "video"
+  },
+  "s04_haram_detail": {
+    "src": "footage/s04_haram_detail.mp4",
+    "type": "video"
+  },
+  "s05_dua_hands": {
+    "src": "footage/s05_dua_hands.mp4",
+    "type": "video"
+  },
+  "s06_pilgrims_close": {
+    "src": "footage/s06_pilgrims_close.mp4",
+    "type": "video"
+  },
+  "s07_peace": {
+    "src": "footage/s07_peace.mp4",
+    "type": "video"
+  },
+  "s08_sky_minarets": {
+    "src": "footage/s08_sky_minarets.mp4",
+    "type": "video"
+  },
+  "s09_nabawi": {
+    "src": "footage/s09_nabawi.mp4",
+    "type": "video"
+  },
   "s10_journey": {
     "src": "footage/s10_journey.mp4",
+    "type": "video"
+  },
+  "s11_hotel_or_kaaba": {
+    "src": "footage/s11_hotel_or_kaaba.mp4",
     "type": "video"
   },
   "s12_cta_kaaba": {
